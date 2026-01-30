@@ -1,0 +1,158 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Окна Хаус</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+
+        .header-height {
+            height: 97px;
+        }
+
+        .section-container {
+            height: 600px;
+        }
+
+        .text-block {
+            top: 230px;
+            left: 444px;
+            width: 580px;
+        }
+
+        .form-block {
+            top: 134px;
+            left: 1070px;
+        }
+
+        .column {
+            width: 180px;
+        }
+
+        .ruler-container {
+            position: absolute;
+            bottom: -37px;
+            left: -87px;
+            width: 620px;
+            height: 118px;
+        }
+    </style>
+</head>
+
+<body class="font-roboto min-w-[1920px]">
+    <div class="page-container">
+        <header class="header-height fixed top-0 w-full z-50 bg-white shadow-md">
+            <div class="container mx-auto px-4 h-full flex items-center justify-between">
+                <!-- Логотип -->
+                <a href="#" class="flex items-center">
+                    <img src="src/logo.svg" alt="Логотип Окна Хаус" class="w-[90px] h-[63px]">
+                </a>
+
+                <!-- Навигация -->
+                <nav class="hidden md:block">
+                    <ul class="flex space-x-8">
+                        <li><a href="#" class="text-black-700 hover:text-orange-500">Услуги</a></li>
+                        <li><a href="#" class="text-black-700 hover:text-orange-500">Продукция</a></li>
+                        <li><a href="#" class="text-black-700 hover:text-orange-500">О компании</a></li>
+                        <li><a href="#" class="text-black-700 hover:text-orange-500">Портфолио</a></li>
+                        <li><a href="#" class="text-black-700 hover:text-orange-500">Вопрос-ответ</a></li>
+                        <li><a href="#" class="text-black-700 hover:text-orange-500">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="flex space-x-4">
+                    <button
+                        class="bg-[#EF7F04] flex gap-3 text-white px-6 py-2 rounded font-bold hover:bg-[#c96c02] transition">
+                        <img src="src/1.svg" alt=""> Заявка на замер </button>
+                    <button
+                        class="bg-[#3B3A63] flex gap-3 text-white px-6 py-2 rounded font-bold hover:bg-[#292863] transition">
+                        <img src="src/2.svg" alt=""> Заказать расчет </button>
+                </div>
+            </div>
+        </header>
+
+        <section class="relative section-container">
+            <!-- Фоновые изображения (60/40 без отступов) -->
+            <div class="absolute inset-0 flex">
+                <div class="w-[60%] h-full bg-[url('src/fon1.svg')] bg-cover bg-center"></div>
+                <div class="w-[40%] h-full bg-[url('src/fon2.svg')] bg-cover bg-center"></div>
+            </div>
+
+            <!-- Затемнение -->
+            <div class="absolute inset-0 bg-[#333349]/85"></div>
+
+            <!-- Контент -->
+            <div class="absolute inset-0">
+                <!-- Текст и колонки -->
+                <div class="text-block absolute text-white">
+                    <h1 class="text-2xl font-bold text-[#EF7F04] mb-2">Окна Хаус -</h1>
+                    <h2 class="text-4xl font-light mb-6">Профессиональный подход<br>к остеклению</h2>
+
+                    <!-- Исправленная структура колонок -->
+                    <div class="flex space-x-8">
+                        <div class="column text-left">
+                            <img src="src/door.svg" alt="Современные окна" class="mb-4">
+                            <p class="text-sm font-normal">Современные окна и балконные конструкции<br>по
+                                доступным ценам</p>
+                        </div>
+                        <div class="column text-left">
+                            <img src="src/hands.svg" alt="Квалифицированный подход" class="mb-4">
+                            <p class="text-sm font-normal ">Квалифицированный подход к решению задач<br>любой
+                                сложности</p>
+                        </div>
+                        <div class="column text-left">
+                            <img src="src/book.svg" alt="Гарантия качества" class="mb-4">
+                            <p class="text-sm font-normal ">Гарантия высочайшего качества<br>нашей продукции
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Форма -->
+                <div class="form-block absolute bg-white rounded-[10px] w-[406px] h-[428px] p-6">
+                    <h3 class="text-center text-[#2F2F51] text-[18px] font-bold mb-6">Вызвать замерщика на дом</h3>
+
+                    <!-- Поля формы -->
+                    <div class="mb-4">
+                        <input type="text" placeholder="Представьтесь, пожалуйста"
+                            class="w-[323px] h-10 bg-[#E2E2E2] rounded-[3px] px-4 text-[#424268]">
+                    </div>
+                    <div class="mb-4">
+                        <input type="tel" placeholder="Номер телефона"
+                            class="w-[323px] h-10 bg-[#E2E2E2] rounded-[3px] px-4 text-[#424268]">
+                    </div>
+                    <div class="mb-4">
+                        <input type="email" placeholder="E-mail"
+                            class="w-[323px] h-10 bg-[#E2E2E2] rounded-[3px] px-4 text-[#424268]">
+                    </div>
+
+                    <!-- Чекбокс -->
+                    <div class="flex items-start mb-6">
+                        <input type="checkbox" id="privacy"
+                            class="mt-1 w-5 h-5 bg-[#E2E2E2] border-none checked:bg-[#2F2F51]">
+                        <label for="privacy" class="ml-2 text-sm text-black-400">
+                            Согласен на обработку персональных данных в соответствии с <a href="#"
+                                class="text-blue-500">
+                                политикой конфиденциальности</a>
+                        </label>
+                    </div>
+
+                    <!-- Кнопка -->
+                    <button
+                        class="w-[199px] h-[] mx-auto block bg-[#EF7F04] text-[14px] text-white py-3 rounded font-bold">
+                        Отправить заявку
+                    </button>
+
+                    <!-- Рулетка (исправлено позиционирование) -->
+                    <div class="ruler-container mt-4">
+                        <img src="src/ruler.svg" alt="Рулетка">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
